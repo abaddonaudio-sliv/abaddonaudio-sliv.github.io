@@ -63,10 +63,26 @@
     footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
     a { color: var(--accent); }
     .kw { color: var(--text); }
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
-    .split div { border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
-    .split strong { display: block; color: var(--text); margin-bottom: 4px; }
-    @media (max-width: 640px) { .split { grid-template-columns: 1fr; } }
+    .split {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px;
+      align-items: stretch;
+    }
+    .split > div {
+      border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+      min-width: 0;
+    }
+    .split strong { display: block; color: var(--text); margin: 0 0 6px; line-height: 1.3; }
+    .split p { margin: 0; }
+    .actions {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px;
+    }
+    .actions .cta {
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      margin: 0; min-width: 0; width: 100%; box-sizing: border-box;
+    }
+    @media (max-width: 640px) {
+      .split, .actions { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -80,13 +96,13 @@
     <div class="card">
       <p>Вы уже сделали первый шаг: нашли слив АБАДДОН. Осталось сверить тариф. На EasyBoosty тот же АБАДДОН и те же посты Boosty, цена около половины официальной.</p>
       <div class="split">
-        <div><strong>Официальный Boosty</strong>Полная цена подписки АБАДДОН. Закрытые посты без оплаты не открываются.</div>
-        <div><strong>Слив АБАДДОН на EasyBoosty</strong>Тот же контент, ориентир — вдвое дешевле. Смотреть в кабинете, не файлом «навсегда».</div>
+        <div><strong>Официальный Boosty</strong><p>Полная цена подписки АБАДДОН. Закрытые посты без оплаты не открываются.</p></div>
+        <div><strong>Слив АБАДДОН на EasyBoosty</strong><p>Тот же контент, ориентир — вдвое дешевле. Смотреть в кабинете, не файлом «навсегда».</p></div>
       </div>
-      <p>
-        <a class="cta cta-primary" href="https://easyboosty.io/bloggers/abaddonaudio?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=blogger">Открыть карточку АБАДДОН и сверить цену →</a>
+      <div class="actions">
+        <a class="cta cta-primary" href="https://easyboosty.io/bloggers/abaddonaudio?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=blogger">Сверить цену АБАДДОН</a>
         <a class="cta cta-secondary" href="https://easyboosty.io/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=catalog">Такие же авторы</a>
-      </p>
+      </div>
     </div>
 
     <h2>Что есть в сливе АБАДДОН</h2>
@@ -126,10 +142,10 @@
 
     <h2>Смотреть слив АБАДДОН</h2>
     <p>Тот же АБАДДОН, тот же Boosty, цена ниже официальной подписки. Следующий шаг — карточка и тариф, не поиск ещё одного канала.</p>
-    <p>
+    <div class="actions">
       <a class="cta cta-primary" href="https://easyboosty.io/bloggers/abaddonaudio?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=blogger">Слив АБАДДОН вдвое дешевле</a>
       <a class="cta cta-secondary" href="https://easyboosty.io/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=catalog">Магазин сливов</a>
-    </p>
+    </div>
 
     <footer>
       <p><a href="https://abaddonaudio-sliv.github.io/">Слив АБАДДОН</a> · источник контента: Boosty · смотреть на <a href="https://easyboosty.io/bloggers/abaddonaudio?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=abaddonaudio-sliv&amp;utm_content=blogger">EasyBoosty</a></p>
